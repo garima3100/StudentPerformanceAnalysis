@@ -1,0 +1,20 @@
+
+========================================
+             STUDENT REPORT CARD
+========================================
+Student ID : STU001
+Gender     : female
+
+SUBJECT             MARKS
+----------------------------------------
+Mathematics         72/100
+Reading             72/100
+Writing             74/100
+----------------------------------------
+Average             72.67/100
+Percentage          72.67%
+Grade               B
+Result               Pass
+========================================
+Note: This is an automatically generated
+academic performance report.

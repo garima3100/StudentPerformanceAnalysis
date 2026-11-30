@@ -1,0 +1,1001 @@
+gender,race/ethnicity,parental level of education,lunch,test preparation course,math score,reading score,writing score,student_id,average,percentage,grade,result
+female,group B,bachelor's degree,standard,none,72,72,74,STU001,72.67,72.67,B,Pass
+female,group C,some college,standard,completed,69,90,88,STU002,82.33,82.33,A,Pass
+female,group B,master's degree,standard,none,90,95,93,STU003,92.67,92.67,A+,Pass
+male,group A,associate's degree,free/reduced,none,47,57,44,STU004,49.33,49.33,F,Pass
+male,group C,some college,standard,none,76,78,75,STU005,76.33,76.33,B,Pass
+female,group B,associate's degree,standard,none,71,83,78,STU006,77.33,77.33,B,Pass
+female,group B,some college,standard,completed,88,95,92,STU007,91.67,91.67,A+,Pass
+male,group B,some college,free/reduced,none,40,43,39,STU008,40.67,40.67,F,Needs Improvement
+male,group D,high school,free/reduced,completed,64,64,67,STU009,65.0,65.0,C,Pass
+female,group B,high school,free/reduced,none,38,60,50,STU010,49.33,49.33,F,Needs Improvement
+male,group C,associate's degree,standard,none,58,54,52,STU011,54.67,54.67,D,Pass
+male,group D,associate's degree,standard,none,40,52,43,STU012,45.0,45.0,F,Pass
+female,group B,high school,standard,none,65,81,73,STU013,73.0,73.0,B,Pass
+male,group A,some college,standard,completed,78,72,70,STU014,73.33,73.33,B,Pass
+female,group A,master's degree,standard,none,50,53,58,STU015,53.67,53.67,D,Pass
+female,group C,some high school,standard,none,69,75,78,STU016,74.0,74.0,B,Pass
+male,group C,high school,standard,none,88,89,86,STU017,87.67,87.67,A,Pass
+female,group B,some high school,free/reduced,none,18,32,28,STU018,26.0,26.0,F,Needs Improvement
+male,group C,master's degree,free/reduced,completed,46,42,46,STU019,44.67,44.67,F,Pass
+female,group C,associate's degree,free/reduced,none,54,58,61,STU020,57.67,57.67,D,Pass
+male,group D,high school,standard,none,66,69,63,STU021,66.0,66.0,C,Pass
+female,group B,some college,free/reduced,completed,65,75,70,STU022,70.0,70.0,B,Pass
+male,group D,some college,standard,none,44,54,53,STU023,50.33,50.33,D,Pass
+female,group C,some high school,standard,none,69,73,73,STU024,71.67,71.67,B,Pass
+male,group D,bachelor's degree,free/reduced,completed,74,71,80,STU025,75.0,75.0,B,Pass
+male,group A,master's degree,free/reduced,none,73,74,72,STU026,73.0,73.0,B,Pass
+male,group B,some college,standard,none,69,54,55,STU027,59.33,59.33,D,Pass
+female,group C,bachelor's degree,standard,none,67,69,75,STU028,70.33,70.33,B,Pass
+male,group C,high school,standard,none,70,70,65,STU029,68.33,68.33,C,Pass
+female,group D,master's degree,standard,none,62,70,75,STU030,69.0,69.0,C,Pass
+female,group D,some college,standard,none,69,74,74,STU031,72.33,72.33,B,Pass
+female,group B,some college,standard,none,63,65,61,STU032,63.0,63.0,C,Pass
+female,group E,master's degree,free/reduced,none,56,72,65,STU033,64.33,64.33,C,Pass
+male,group D,some college,standard,none,40,42,38,STU034,40.0,40.0,F,Needs Improvement
+male,group E,some college,standard,none,97,87,82,STU035,88.67,88.67,A,Pass
+male,group E,associate's degree,standard,completed,81,81,79,STU036,80.33,80.33,A,Pass
+female,group D,associate's degree,standard,none,74,81,83,STU037,79.33,79.33,B,Pass
+female,group D,some high school,free/reduced,none,50,64,59,STU038,57.67,57.67,D,Pass
+female,group D,associate's degree,free/reduced,completed,75,90,88,STU039,84.33,84.33,A,Pass
+male,group B,associate's degree,free/reduced,none,57,56,57,STU040,56.67,56.67,D,Pass
+male,group C,associate's degree,free/reduced,none,55,61,54,STU041,56.67,56.67,D,Pass
+female,group C,associate's degree,standard,none,58,73,68,STU042,66.33,66.33,C,Pass
+female,group B,associate's degree,standard,none,53,58,65,STU043,58.67,58.67,D,Pass
+male,group B,some college,free/reduced,completed,59,65,66,STU044,63.33,63.33,C,Pass
+female,group E,associate's degree,free/reduced,none,50,56,54,STU045,53.33,53.33,D,Pass
+male,group B,associate's degree,standard,none,65,54,57,STU046,58.67,58.67,D,Pass
+female,group A,associate's degree,standard,completed,55,65,62,STU047,60.67,60.67,C,Pass
+female,group C,high school,standard,none,66,71,76,STU048,71.0,71.0,B,Pass
+female,group D,associate's degree,free/reduced,completed,57,74,76,STU049,69.0,69.0,C,Pass
+male,group C,high school,standard,completed,82,84,82,STU050,82.67,82.67,A,Pass
+male,group E,some college,standard,none,53,55,48,STU051,52.0,52.0,D,Pass
+male,group E,associate's degree,free/reduced,completed,77,69,68,STU052,71.33,71.33,B,Pass
+male,group C,some college,standard,none,53,44,42,STU053,46.33,46.33,F,Pass
+male,group D,high school,standard,none,88,78,75,STU054,80.33,80.33,A,Pass
+female,group C,some high school,free/reduced,completed,71,84,87,STU055,80.67,80.67,A,Pass
+female,group C,high school,free/reduced,none,33,41,43,STU056,39.0,39.0,F,Needs Improvement
+female,group E,associate's degree,standard,completed,82,85,86,STU057,84.33,84.33,A,Pass
+male,group D,associate's degree,standard,none,52,55,49,STU058,52.0,52.0,D,Pass
+male,group D,some college,standard,completed,58,59,58,STU059,58.33,58.33,D,Pass
+female,group C,some high school,free/reduced,none,0,17,10,STU060,9.0,9.0,F,Needs Improvement
+male,group E,bachelor's degree,free/reduced,completed,79,74,72,STU061,75.0,75.0,B,Pass
+male,group A,some high school,free/reduced,none,39,39,34,STU062,37.33,37.33,F,Needs Improvement
+male,group A,associate's degree,free/reduced,none,62,61,55,STU063,59.33,59.33,D,Pass
+female,group C,associate's degree,standard,none,69,80,71,STU064,73.33,73.33,B,Pass
+female,group D,some high school,standard,none,59,58,59,STU065,58.67,58.67,D,Pass
+male,group B,some high school,standard,none,67,64,61,STU066,64.0,64.0,C,Pass
+male,group D,some high school,free/reduced,none,45,37,37,STU067,39.67,39.67,F,Needs Improvement
+female,group C,some college,standard,none,60,72,74,STU068,68.67,68.67,C,Pass
+male,group B,associate's degree,free/reduced,none,61,58,56,STU069,58.33,58.33,D,Pass
+female,group C,associate's degree,standard,none,39,64,57,STU070,53.33,53.33,D,Needs Improvement
+female,group D,some college,free/reduced,completed,58,63,73,STU071,64.67,64.67,C,Pass
+male,group D,some college,standard,completed,63,55,63,STU072,60.33,60.33,C,Pass
+female,group A,associate's degree,free/reduced,none,41,51,48,STU073,46.67,46.67,F,Pass
+male,group C,some high school,free/reduced,none,61,57,56,STU074,58.0,58.0,D,Pass
+male,group C,some high school,standard,none,49,49,41,STU075,46.33,46.33,F,Pass
+male,group B,associate's degree,free/reduced,none,44,41,38,STU076,41.0,41.0,F,Needs Improvement
+male,group E,some high school,standard,none,30,26,22,STU077,26.0,26.0,F,Needs Improvement
+male,group A,bachelor's degree,standard,completed,80,78,81,STU078,79.67,79.67,B,Pass
+female,group D,some high school,standard,completed,61,74,72,STU079,69.0,69.0,C,Pass
+female,group E,master's degree,standard,none,62,68,68,STU080,66.0,66.0,C,Pass
+female,group B,associate's degree,standard,none,47,49,50,STU081,48.67,48.67,F,Pass
+male,group B,high school,free/reduced,none,49,45,45,STU082,46.33,46.33,F,Pass
+male,group A,some college,free/reduced,completed,50,47,54,STU083,50.33,50.33,D,Pass
+male,group E,associate's degree,standard,none,72,64,63,STU084,66.33,66.33,C,Pass
+male,group D,high school,free/reduced,none,42,39,34,STU085,38.33,38.33,F,Needs Improvement
+female,group C,some college,standard,none,73,80,82,STU086,78.33,78.33,B,Pass
+female,group C,some college,free/reduced,none,76,83,88,STU087,82.33,82.33,A,Pass
+female,group D,associate's degree,standard,none,71,71,74,STU088,72.0,72.0,B,Pass
+female,group A,some college,standard,none,58,70,67,STU089,65.0,65.0,C,Pass
+female,group D,some high school,standard,none,73,86,82,STU090,80.33,80.33,A,Pass
+female,group C,bachelor's degree,standard,none,65,72,74,STU091,70.33,70.33,B,Pass
+male,group C,high school,free/reduced,none,27,34,36,STU092,32.33,32.33,F,Needs Improvement
+male,group C,high school,standard,none,71,79,71,STU093,73.67,73.67,B,Pass
+male,group C,associate's degree,free/reduced,completed,43,45,50,STU094,46.0,46.0,F,Pass
+female,group B,some college,standard,none,79,86,92,STU095,85.67,85.67,A,Pass
+male,group C,associate's degree,free/reduced,completed,78,81,82,STU096,80.33,80.33,A,Pass
+male,group B,some high school,standard,completed,65,66,62,STU097,64.33,64.33,C,Pass
+female,group E,some college,standard,completed,63,72,70,STU098,68.33,68.33,C,Pass
+female,group D,some college,free/reduced,none,58,67,62,STU099,62.33,62.33,C,Pass
+female,group D,bachelor's degree,standard,none,65,67,62,STU100,64.67,64.67,C,Pass
+male,group B,some college,standard,none,79,67,67,STU101,71.0,71.0,B,Pass
+male,group D,bachelor's degree,standard,completed,68,74,74,STU102,72.0,72.0,B,Pass
+female,group D,associate's degree,standard,none,85,91,89,STU103,88.33,88.33,A,Pass
+male,group B,high school,standard,completed,60,44,47,STU104,50.33,50.33,D,Pass
+male,group C,some college,standard,completed,98,86,90,STU105,91.33,91.33,A+,Pass
+female,group C,some college,standard,none,58,67,72,STU106,65.67,65.67,C,Pass
+female,group D,master's degree,standard,none,87,100,100,STU107,95.67,95.67,A+,Pass
+male,group E,associate's degree,standard,completed,66,63,64,STU108,64.33,64.33,C,Pass
+female,group B,associate's degree,free/reduced,none,52,76,70,STU109,66.0,66.0,C,Pass
+female,group B,some high school,standard,none,70,64,72,STU110,68.67,68.67,C,Pass
+female,group D,associate's degree,free/reduced,completed,77,89,98,STU111,88.0,88.0,A,Pass
+male,group C,high school,standard,none,62,55,49,STU112,55.33,55.33,D,Pass
+male,group A,associate's degree,standard,none,54,53,47,STU113,51.33,51.33,D,Pass
+female,group D,some college,standard,none,51,58,54,STU114,54.33,54.33,D,Pass
+female,group E,bachelor's degree,standard,completed,99,100,100,STU115,99.67,99.67,A+,Pass
+male,group C,high school,standard,none,84,77,74,STU116,78.33,78.33,B,Pass
+female,group B,bachelor's degree,free/reduced,none,75,85,82,STU117,80.67,80.67,A,Pass
+female,group D,bachelor's degree,standard,none,78,82,79,STU118,79.67,79.67,B,Pass
+female,group D,some high school,standard,none,51,63,61,STU119,58.33,58.33,D,Pass
+female,group C,some college,standard,none,55,69,65,STU120,63.0,63.0,C,Pass
+female,group C,bachelor's degree,standard,completed,79,92,89,STU121,86.67,86.67,A,Pass
+male,group B,associate's degree,standard,completed,91,89,92,STU122,90.67,90.67,A+,Pass
+female,group C,some college,standard,completed,88,93,93,STU123,91.33,91.33,A+,Pass
+male,group D,high school,free/reduced,none,63,57,56,STU124,58.67,58.67,D,Pass
+male,group E,some college,standard,none,83,80,73,STU125,78.67,78.67,B,Pass
+female,group B,high school,standard,none,87,95,86,STU126,89.33,89.33,A,Pass
+male,group B,some high school,standard,none,72,68,67,STU127,69.0,69.0,C,Pass
+male,group D,some college,standard,completed,65,77,74,STU128,72.0,72.0,B,Pass
+male,group D,master's degree,standard,none,82,82,74,STU129,79.33,79.33,B,Pass
+female,group A,bachelor's degree,standard,none,51,49,51,STU130,50.33,50.33,D,Pass
+male,group D,master's degree,standard,none,89,84,82,STU131,85.0,85.0,A,Pass
+male,group C,some high school,free/reduced,completed,53,37,40,STU132,43.33,43.33,F,Needs Improvement
+male,group E,some college,free/reduced,completed,87,74,70,STU133,77.0,77.0,B,Pass
+female,group C,some college,standard,completed,75,81,84,STU134,80.0,80.0,A,Pass
+male,group D,bachelor's degree,free/reduced,completed,74,79,75,STU135,76.0,76.0,B,Pass
+male,group C,bachelor's degree,standard,none,58,55,48,STU136,53.67,53.67,D,Pass
+male,group B,some high school,standard,completed,51,54,41,STU137,48.67,48.67,F,Pass
+male,group E,high school,standard,none,70,55,56,STU138,60.33,60.33,C,Pass
+female,group C,associate's degree,standard,none,59,66,67,STU139,64.0,64.0,C,Pass
+male,group D,some college,standard,completed,71,61,69,STU140,67.0,67.0,C,Pass
+female,group D,some high school,standard,none,76,72,71,STU141,73.0,73.0,B,Pass
+female,group C,some college,free/reduced,none,59,62,64,STU142,61.67,61.67,C,Pass
+female,group E,some college,free/reduced,completed,42,55,54,STU143,50.33,50.33,D,Pass
+male,group A,high school,standard,none,57,43,47,STU144,49.0,49.0,F,Pass
+male,group D,some college,standard,none,88,73,78,STU145,79.67,79.67,B,Pass
+female,group C,some college,free/reduced,none,22,39,33,STU146,31.33,31.33,F,Needs Improvement
+male,group B,some high school,standard,none,88,84,75,STU147,82.33,82.33,A,Pass
+male,group C,associate's degree,free/reduced,none,73,68,66,STU148,69.0,69.0,C,Pass
+female,group D,bachelor's degree,standard,completed,68,75,81,STU149,74.67,74.67,B,Pass
+male,group E,associate's degree,free/reduced,completed,100,100,93,STU150,97.67,97.67,A+,Pass
+male,group A,some high school,standard,completed,62,67,69,STU151,66.0,66.0,C,Pass
+male,group A,bachelor's degree,standard,none,77,67,68,STU152,70.67,70.67,B,Pass
+female,group B,associate's degree,standard,completed,59,70,66,STU153,65.0,65.0,C,Pass
+male,group D,bachelor's degree,standard,none,54,49,47,STU154,50.0,50.0,D,Pass
+male,group D,some high school,standard,none,62,67,61,STU155,63.33,63.33,C,Pass
+female,group C,some college,standard,completed,70,89,88,STU156,82.33,82.33,A,Pass
+female,group E,high school,free/reduced,completed,66,74,78,STU157,72.67,72.67,B,Pass
+male,group B,some college,free/reduced,none,60,60,60,STU158,60.0,60.0,C,Pass
+female,group B,associate's degree,standard,completed,61,86,87,STU159,78.0,78.0,B,Pass
+male,group D,associate's degree,free/reduced,none,66,62,64,STU160,64.0,64.0,C,Pass
+male,group B,associate's degree,free/reduced,completed,82,78,74,STU161,78.0,78.0,B,Pass
+female,group E,some college,free/reduced,completed,75,88,85,STU162,82.67,82.67,A,Pass
+male,group B,master's degree,free/reduced,none,49,53,52,STU163,51.33,51.33,D,Pass
+male,group C,high school,standard,none,52,53,49,STU164,51.33,51.33,D,Pass
+female,group E,master's degree,standard,none,81,92,91,STU165,88.0,88.0,A,Pass
+female,group C,bachelor's degree,standard,completed,96,100,100,STU166,98.67,98.67,A+,Pass
+male,group C,high school,free/reduced,completed,53,51,51,STU167,51.67,51.67,D,Pass
+female,group B,master's degree,free/reduced,completed,58,76,78,STU168,70.67,70.67,B,Pass
+female,group B,high school,standard,completed,68,83,78,STU169,76.33,76.33,B,Pass
+female,group C,some college,free/reduced,completed,67,75,70,STU170,70.67,70.67,B,Pass
+male,group A,high school,standard,completed,72,73,74,STU171,73.0,73.0,B,Pass
+male,group E,some high school,standard,none,94,88,78,STU172,86.67,86.67,A,Pass
+female,group D,some college,standard,none,79,86,81,STU173,82.0,82.0,A,Pass
+female,group C,associate's degree,standard,none,63,67,70,STU174,66.67,66.67,C,Pass
+female,group C,bachelor's degree,free/reduced,completed,43,51,54,STU175,49.33,49.33,F,Pass
+female,group C,master's degree,standard,completed,81,91,87,STU176,86.33,86.33,A,Pass
+female,group B,high school,free/reduced,completed,46,54,58,STU177,52.67,52.67,D,Pass
+female,group C,associate's degree,standard,completed,71,77,77,STU178,75.0,75.0,B,Pass
+female,group B,master's degree,free/reduced,completed,52,70,62,STU179,61.33,61.33,C,Pass
+female,group D,some high school,standard,completed,97,100,100,STU180,99.0,99.0,A+,Pass
+male,group C,master's degree,free/reduced,completed,62,68,75,STU181,68.33,68.33,C,Pass
+female,group C,some college,free/reduced,none,46,64,66,STU182,58.67,58.67,D,Pass
+female,group E,high school,standard,none,50,50,47,STU183,49.0,49.0,F,Pass
+female,group D,associate's degree,standard,none,65,69,70,STU184,68.0,68.0,C,Pass
+male,group C,some high school,free/reduced,completed,45,52,49,STU185,48.67,48.67,F,Pass
+male,group C,associate's degree,free/reduced,completed,65,67,65,STU186,65.67,65.67,C,Pass
+male,group E,high school,standard,none,80,76,65,STU187,73.67,73.67,B,Pass
+male,group D,some high school,standard,completed,62,66,68,STU188,65.33,65.33,C,Pass
+male,group B,some high school,free/reduced,none,48,52,45,STU189,48.33,48.33,F,Pass
+female,group C,bachelor's degree,standard,none,77,88,87,STU190,84.0,84.0,A,Pass
+female,group E,associate's degree,standard,none,66,65,69,STU191,66.67,66.67,C,Pass
+male,group D,some college,standard,completed,76,83,79,STU192,79.33,79.33,B,Pass
+female,group B,some high school,standard,none,62,64,66,STU193,64.0,64.0,C,Pass
+male,group D,some college,standard,completed,77,62,62,STU194,67.0,67.0,C,Pass
+female,group C,master's degree,standard,completed,69,84,85,STU195,79.33,79.33,B,Pass
+male,group D,associate's degree,standard,none,61,55,52,STU196,56.0,56.0,D,Pass
+male,group C,some high school,free/reduced,completed,59,69,65,STU197,64.33,64.33,C,Pass
+male,group E,high school,free/reduced,none,55,56,51,STU198,54.0,54.0,D,Pass
+female,group B,some college,free/reduced,none,45,53,55,STU199,51.0,51.0,D,Pass
+female,group B,bachelor's degree,free/reduced,none,78,79,76,STU200,77.67,77.67,B,Pass
+female,group C,associate's degree,standard,completed,67,84,86,STU201,79.0,79.0,B,Pass
+female,group D,some college,free/reduced,none,65,81,77,STU202,74.33,74.33,B,Pass
+male,group C,associate's degree,standard,none,69,77,69,STU203,71.67,71.67,B,Pass
+female,group B,associate's degree,standard,none,57,69,68,STU204,64.67,64.67,C,Pass
+male,group C,some college,standard,none,59,41,42,STU205,47.33,47.33,F,Pass
+male,group D,some high school,standard,completed,74,71,78,STU206,74.33,74.33,B,Pass
+male,group E,bachelor's degree,standard,none,82,62,62,STU207,68.67,68.67,C,Pass
+male,group E,high school,standard,completed,81,80,76,STU208,79.0,79.0,B,Pass
+female,group B,some college,free/reduced,none,74,81,76,STU209,77.0,77.0,B,Pass
+female,group B,some college,free/reduced,none,58,61,66,STU210,61.67,61.67,C,Pass
+male,group D,some high school,free/reduced,completed,80,79,79,STU211,79.33,79.33,B,Pass
+male,group C,some college,free/reduced,none,35,28,27,STU212,30.0,30.0,F,Needs Improvement
+female,group C,high school,free/reduced,none,42,62,60,STU213,54.67,54.67,D,Pass
+male,group C,associate's degree,free/reduced,completed,60,51,56,STU214,55.67,55.67,D,Pass
+male,group E,high school,standard,completed,87,91,81,STU215,86.33,86.33,A,Pass
+male,group B,some high school,standard,completed,84,83,75,STU216,80.67,80.67,A,Pass
+female,group E,associate's degree,free/reduced,completed,83,86,88,STU217,85.67,85.67,A,Pass
+female,group C,high school,free/reduced,none,34,42,39,STU218,38.33,38.33,F,Needs Improvement
+male,group B,high school,free/reduced,none,66,77,70,STU219,71.0,71.0,B,Pass
+male,group B,some high school,standard,completed,61,56,56,STU220,57.67,57.67,D,Pass
+female,group D,high school,standard,completed,56,68,74,STU221,66.0,66.0,C,Pass
+male,group B,associate's degree,standard,none,87,85,73,STU222,81.67,81.67,A,Pass
+female,group C,some high school,free/reduced,none,55,65,62,STU223,60.67,60.67,C,Pass
+male,group D,some high school,standard,none,86,80,75,STU224,80.33,80.33,A,Pass
+female,group B,associate's degree,standard,completed,52,66,73,STU225,63.67,63.67,C,Pass
+female,group E,master's degree,free/reduced,none,45,56,54,STU226,51.67,51.67,D,Pass
+female,group C,some college,standard,none,72,72,71,STU227,71.67,71.67,B,Pass
+male,group D,high school,standard,none,57,50,54,STU228,53.67,53.67,D,Pass
+male,group A,some high school,free/reduced,none,68,72,64,STU229,68.0,68.0,C,Pass
+female,group C,some college,standard,completed,88,95,94,STU230,92.33,92.33,A+,Pass
+male,group D,some college,standard,none,76,64,66,STU231,68.67,68.67,C,Pass
+male,group C,associate's degree,standard,none,46,43,42,STU232,43.67,43.67,F,Pass
+female,group B,bachelor's degree,standard,none,67,86,83,STU233,78.67,78.67,B,Pass
+male,group E,some high school,standard,none,92,87,78,STU234,85.67,85.67,A,Pass
+male,group C,bachelor's degree,standard,completed,83,82,84,STU235,83.0,83.0,A,Pass
+male,group D,associate's degree,standard,none,80,75,77,STU236,77.33,77.33,B,Pass
+male,group D,bachelor's degree,free/reduced,none,63,66,67,STU237,65.33,65.33,C,Pass
+female,group D,some high school,standard,completed,64,60,74,STU238,66.0,66.0,C,Pass
+male,group B,some college,standard,none,54,52,51,STU239,52.33,52.33,D,Pass
+male,group C,associate's degree,standard,none,84,80,80,STU240,81.33,81.33,A,Pass
+male,group D,high school,free/reduced,completed,73,68,66,STU241,69.0,69.0,C,Pass
+female,group E,bachelor's degree,standard,none,80,83,83,STU242,82.0,82.0,A,Pass
+female,group D,high school,standard,none,56,52,55,STU243,54.33,54.33,D,Pass
+male,group E,some college,standard,none,59,51,43,STU244,51.0,51.0,D,Pass
+male,group D,some high school,standard,none,75,74,69,STU245,72.67,72.67,B,Pass
+male,group C,associate's degree,standard,none,85,76,71,STU246,77.33,77.33,B,Pass
+male,group E,associate's degree,standard,none,89,76,74,STU247,79.67,79.67,B,Pass
+female,group B,high school,standard,completed,58,70,68,STU248,65.33,65.33,C,Pass
+female,group B,high school,standard,none,65,64,62,STU249,63.67,63.67,C,Pass
+male,group C,high school,standard,none,68,60,53,STU250,60.33,60.33,C,Pass
+male,group A,some high school,standard,completed,47,49,49,STU251,48.33,48.33,F,Pass
+female,group D,some college,free/reduced,none,71,83,83,STU252,79.0,79.0,B,Pass
+female,group B,some high school,standard,completed,60,70,70,STU253,66.67,66.67,C,Pass
+male,group D,master's degree,standard,none,80,80,72,STU254,77.33,77.33,B,Pass
+male,group D,high school,standard,none,54,52,52,STU255,52.67,52.67,D,Pass
+female,group E,some college,standard,none,62,73,70,STU256,68.33,68.33,C,Pass
+female,group C,associate's degree,free/reduced,none,64,73,68,STU257,68.33,68.33,C,Pass
+male,group C,associate's degree,standard,completed,78,77,77,STU258,77.33,77.33,B,Pass
+female,group B,some college,standard,none,70,75,78,STU259,74.33,74.33,B,Pass
+female,group C,master's degree,free/reduced,completed,65,81,81,STU260,75.67,75.67,B,Pass
+female,group C,some high school,free/reduced,completed,64,79,77,STU261,73.33,73.33,B,Pass
+male,group C,some college,standard,completed,79,79,78,STU262,78.67,78.67,B,Pass
+female,group C,some high school,free/reduced,none,44,50,51,STU263,48.33,48.33,F,Pass
+female,group E,high school,standard,none,99,93,90,STU264,94.0,94.0,A+,Pass
+male,group D,high school,standard,none,76,73,68,STU265,72.33,72.33,B,Pass
+male,group D,some high school,free/reduced,none,59,42,41,STU266,47.33,47.33,F,Pass
+female,group C,bachelor's degree,standard,none,63,75,81,STU267,73.0,73.0,B,Pass
+female,group D,high school,standard,none,69,72,77,STU268,72.67,72.67,B,Pass
+female,group D,associate's degree,standard,completed,88,92,95,STU269,91.67,91.67,A+,Pass
+female,group E,some college,free/reduced,none,71,76,70,STU270,72.33,72.33,B,Pass
+male,group C,bachelor's degree,standard,none,69,63,61,STU271,64.33,64.33,C,Pass
+male,group C,some college,standard,none,58,49,42,STU272,49.67,49.67,F,Pass
+female,group D,associate's degree,free/reduced,none,47,53,58,STU273,52.67,52.67,D,Pass
+female,group D,some college,standard,none,65,70,71,STU274,68.67,68.67,C,Pass
+male,group B,some college,standard,completed,88,85,76,STU275,83.0,83.0,A,Pass
+male,group C,bachelor's degree,standard,none,83,78,73,STU276,78.0,78.0,B,Pass
+female,group C,some high school,standard,completed,85,92,93,STU277,90.0,90.0,A+,Pass
+female,group E,high school,standard,completed,59,63,75,STU278,65.67,65.67,C,Pass
+female,group C,some high school,free/reduced,none,65,86,80,STU279,77.0,77.0,B,Pass
+male,group B,bachelor's degree,free/reduced,none,73,56,57,STU280,62.0,62.0,C,Pass
+male,group D,high school,standard,none,53,52,42,STU281,49.0,49.0,F,Pass
+male,group D,high school,standard,none,45,48,46,STU282,46.33,46.33,F,Pass
+female,group D,bachelor's degree,free/reduced,none,73,79,84,STU283,78.67,78.67,B,Pass
+female,group D,some college,free/reduced,completed,70,78,78,STU284,75.33,75.33,B,Pass
+female,group B,some high school,standard,none,37,46,46,STU285,43.0,43.0,F,Needs Improvement
+male,group B,associate's degree,standard,completed,81,82,82,STU286,81.67,81.67,A,Pass
+male,group E,associate's degree,standard,completed,97,82,88,STU287,89.0,89.0,A,Pass
+female,group B,some high school,standard,none,67,89,82,STU288,79.33,79.33,B,Pass
+male,group B,bachelor's degree,free/reduced,none,88,75,76,STU289,79.67,79.67,B,Pass
+male,group E,some high school,standard,completed,77,76,77,STU290,76.67,76.67,B,Pass
+male,group C,associate's degree,standard,none,76,70,68,STU291,71.33,71.33,B,Pass
+male,group D,some high school,standard,none,86,73,70,STU292,76.33,76.33,B,Pass
+male,group C,some high school,standard,completed,63,60,57,STU293,60.0,60.0,C,Pass
+female,group E,bachelor's degree,standard,none,65,73,75,STU294,71.0,71.0,B,Pass
+male,group D,high school,free/reduced,completed,78,77,80,STU295,78.33,78.33,B,Pass
+male,group B,associate's degree,free/reduced,none,67,62,60,STU296,63.0,63.0,C,Pass
+male,group A,some high school,standard,completed,46,41,43,STU297,43.33,43.33,F,Pass
+male,group E,associate's degree,standard,completed,71,74,68,STU298,71.0,71.0,B,Pass
+male,group C,high school,free/reduced,completed,40,46,50,STU299,45.33,45.33,F,Pass
+male,group D,associate's degree,free/reduced,none,90,87,75,STU300,84.0,84.0,A,Pass
+male,group A,some college,free/reduced,completed,81,78,81,STU301,80.0,80.0,A,Pass
+male,group D,some high school,free/reduced,none,56,54,52,STU302,54.0,54.0,D,Pass
+female,group C,associate's degree,standard,completed,67,84,81,STU303,77.33,77.33,B,Pass
+male,group B,associate's degree,standard,none,80,76,64,STU304,73.33,73.33,B,Pass
+female,group C,associate's degree,standard,completed,74,75,83,STU305,77.33,77.33,B,Pass
+male,group A,some college,standard,none,69,67,69,STU306,68.33,68.33,C,Pass
+male,group E,some college,standard,completed,99,87,81,STU307,89.0,89.0,A,Pass
+male,group C,some high school,standard,none,51,52,44,STU308,49.0,49.0,F,Pass
+female,group B,associate's degree,free/reduced,none,53,71,67,STU309,63.67,63.67,C,Pass
+female,group D,high school,free/reduced,none,49,57,52,STU310,52.67,52.67,D,Pass
+female,group B,associate's degree,standard,none,73,76,80,STU311,76.33,76.33,B,Pass
+male,group B,bachelor's degree,standard,none,66,60,57,STU312,61.0,61.0,C,Pass
+male,group D,bachelor's degree,standard,completed,67,61,68,STU313,65.33,65.33,C,Pass
+female,group C,associate's degree,free/reduced,completed,68,67,69,STU314,68.0,68.0,C,Pass
+female,group C,bachelor's degree,standard,completed,59,64,75,STU315,66.0,66.0,C,Pass
+male,group C,high school,standard,none,71,66,65,STU316,67.33,67.33,C,Pass
+female,group D,master's degree,standard,completed,77,82,91,STU317,83.33,83.33,A,Pass
+male,group C,associate's degree,standard,none,83,72,78,STU318,77.67,77.67,B,Pass
+male,group B,bachelor's degree,standard,none,63,71,69,STU319,67.67,67.67,C,Pass
+female,group D,associate's degree,free/reduced,none,56,65,63,STU320,61.33,61.33,C,Pass
+female,group C,high school,free/reduced,completed,67,79,84,STU321,76.67,76.67,B,Pass
+female,group E,high school,standard,none,75,86,79,STU322,80.0,80.0,A,Pass
+female,group C,some college,standard,none,71,81,80,STU323,77.33,77.33,B,Pass
+female,group C,some high school,free/reduced,none,43,53,53,STU324,49.67,49.67,F,Pass
+female,group C,high school,free/reduced,none,41,46,43,STU325,43.33,43.33,F,Pass
+female,group C,some college,standard,none,82,90,94,STU326,88.67,88.67,A,Pass
+male,group C,some college,standard,none,61,61,62,STU327,61.33,61.33,C,Pass
+male,group A,some college,free/reduced,none,28,23,19,STU328,23.33,23.33,F,Needs Improvement
+male,group C,associate's degree,standard,completed,82,75,77,STU329,78.0,78.0,B,Pass
+female,group B,some high school,standard,none,41,55,51,STU330,49.0,49.0,F,Pass
+male,group C,high school,standard,none,71,60,61,STU331,64.0,64.0,C,Pass
+male,group C,associate's degree,standard,none,47,37,35,STU332,39.67,39.67,F,Needs Improvement
+male,group E,associate's degree,standard,completed,62,56,53,STU333,57.0,57.0,D,Pass
+male,group B,associate's degree,standard,none,90,78,81,STU334,83.0,83.0,A,Pass
+female,group C,bachelor's degree,standard,none,83,93,95,STU335,90.33,90.33,A+,Pass
+female,group B,some college,free/reduced,none,61,68,66,STU336,65.0,65.0,C,Pass
+male,group D,some high school,standard,completed,76,70,69,STU337,71.67,71.67,B,Pass
+male,group C,associate's degree,standard,none,49,51,43,STU338,47.67,47.67,F,Pass
+female,group B,some high school,free/reduced,none,24,38,27,STU339,29.67,29.67,F,Needs Improvement
+female,group D,some high school,free/reduced,completed,35,55,60,STU340,50.0,50.0,D,Needs Improvement
+male,group C,high school,free/reduced,none,58,61,52,STU341,57.0,57.0,D,Pass
+female,group C,high school,standard,none,61,73,63,STU342,65.67,65.67,C,Pass
+female,group B,high school,standard,completed,69,76,74,STU343,73.0,73.0,B,Pass
+male,group D,associate's degree,standard,completed,67,72,67,STU344,68.67,68.67,C,Pass
+male,group D,some college,standard,none,79,73,67,STU345,73.0,73.0,B,Pass
+female,group C,high school,standard,none,72,80,75,STU346,75.67,75.67,B,Pass
+male,group B,some college,standard,none,62,61,57,STU347,60.0,60.0,C,Pass
+female,group C,bachelor's degree,standard,completed,77,94,95,STU348,88.67,88.67,A,Pass
+male,group D,high school,free/reduced,none,75,74,66,STU349,71.67,71.67,B,Pass
+male,group E,associate's degree,standard,none,87,74,76,STU350,79.0,79.0,B,Pass
+female,group B,bachelor's degree,standard,none,52,65,69,STU351,62.0,62.0,C,Pass
+male,group E,some college,standard,none,66,57,52,STU352,58.33,58.33,D,Pass
+female,group C,some college,standard,completed,63,78,80,STU353,73.67,73.67,B,Pass
+female,group C,associate's degree,standard,none,46,58,57,STU354,53.67,53.67,D,Pass
+female,group C,some college,standard,none,59,71,70,STU355,66.67,66.67,C,Pass
+female,group B,bachelor's degree,standard,none,61,72,70,STU356,67.67,67.67,C,Pass
+male,group A,associate's degree,standard,none,63,61,61,STU357,61.67,61.67,C,Pass
+female,group C,some college,free/reduced,completed,42,66,69,STU358,59.0,59.0,D,Pass
+male,group D,some college,free/reduced,none,59,62,61,STU359,60.67,60.67,C,Pass
+female,group D,some college,standard,none,80,90,89,STU360,86.33,86.33,A,Pass
+female,group B,high school,standard,none,58,62,59,STU361,59.67,59.67,D,Pass
+male,group B,some high school,standard,completed,85,84,78,STU362,82.33,82.33,A,Pass
+female,group C,some college,standard,none,52,58,58,STU363,56.0,56.0,D,Pass
+female,group D,some high school,free/reduced,none,27,34,32,STU364,31.0,31.0,F,Needs Improvement
+male,group C,some college,standard,none,59,60,58,STU365,59.0,59.0,D,Pass
+male,group A,bachelor's degree,free/reduced,completed,49,58,60,STU366,55.67,55.67,D,Pass
+male,group C,high school,standard,completed,69,58,53,STU367,60.0,60.0,C,Pass
+male,group C,bachelor's degree,free/reduced,none,61,66,61,STU368,62.67,62.67,C,Pass
+female,group A,some high school,free/reduced,none,44,64,58,STU369,55.33,55.33,D,Pass
+female,group D,some high school,standard,none,73,84,85,STU370,80.67,80.67,A,Pass
+male,group E,some college,standard,none,84,77,71,STU371,77.33,77.33,B,Pass
+female,group C,some college,free/reduced,completed,45,73,70,STU372,62.67,62.67,C,Pass
+male,group D,some high school,standard,none,74,74,72,STU373,73.33,73.33,B,Pass
+female,group D,some college,standard,completed,82,97,96,STU374,91.67,91.67,A+,Pass
+female,group D,bachelor's degree,standard,none,59,70,73,STU375,67.33,67.33,C,Pass
+male,group E,associate's degree,free/reduced,none,46,43,41,STU376,43.33,43.33,F,Pass
+female,group D,some high school,standard,none,80,90,82,STU377,84.0,84.0,A,Pass
+female,group D,master's degree,free/reduced,completed,85,95,100,STU378,93.33,93.33,A+,Pass
+female,group A,some high school,standard,none,71,83,77,STU379,77.0,77.0,B,Pass
+male,group A,bachelor's degree,standard,none,66,64,62,STU380,64.0,64.0,C,Pass
+female,group B,associate's degree,standard,none,80,86,83,STU381,83.0,83.0,A,Pass
+male,group C,associate's degree,standard,completed,87,100,95,STU382,94.0,94.0,A+,Pass
+male,group C,master's degree,free/reduced,none,79,81,71,STU383,77.0,77.0,B,Pass
+female,group E,some high school,free/reduced,none,38,49,45,STU384,44.0,44.0,F,Needs Improvement
+female,group A,some high school,free/reduced,none,38,43,43,STU385,41.33,41.33,F,Needs Improvement
+female,group E,some college,standard,none,67,76,75,STU386,72.67,72.67,B,Pass
+female,group E,bachelor's degree,standard,none,64,73,70,STU387,69.0,69.0,C,Pass
+female,group C,associate's degree,free/reduced,none,57,78,67,STU388,67.33,67.33,C,Pass
+female,group D,high school,standard,none,62,64,64,STU389,63.33,63.33,C,Pass
+male,group D,master's degree,standard,none,73,70,75,STU390,72.67,72.67,B,Pass
+male,group E,some high school,free/reduced,completed,73,67,59,STU391,66.33,66.33,C,Pass
+female,group D,some college,standard,none,77,68,77,STU392,74.0,74.0,B,Pass
+male,group E,some college,standard,none,76,67,67,STU393,70.0,70.0,B,Pass
+male,group C,associate's degree,standard,completed,57,54,56,STU394,55.67,55.67,D,Pass
+female,group C,some high school,standard,completed,65,74,77,STU395,72.0,72.0,B,Pass
+male,group A,high school,free/reduced,none,48,45,41,STU396,44.67,44.67,F,Pass
+female,group B,high school,free/reduced,none,50,67,63,STU397,60.0,60.0,C,Pass
+female,group C,associate's degree,standard,none,85,89,95,STU398,89.67,89.67,A,Pass
+male,group B,some high school,standard,none,74,63,57,STU399,64.67,64.67,C,Pass
+male,group D,some high school,standard,none,60,59,54,STU400,57.67,57.67,D,Pass
+female,group C,some high school,standard,completed,59,54,67,STU401,60.0,60.0,C,Pass
+male,group A,some college,standard,none,53,43,43,STU402,46.33,46.33,F,Pass
+female,group A,some college,free/reduced,none,49,65,55,STU403,56.33,56.33,D,Pass
+female,group D,high school,standard,completed,88,99,100,STU404,95.67,95.67,A+,Pass
+female,group C,high school,standard,none,54,59,62,STU405,58.33,58.33,D,Pass
+female,group C,some high school,standard,none,63,73,68,STU406,68.0,68.0,C,Pass
+male,group B,associate's degree,standard,completed,65,65,63,STU407,64.33,64.33,C,Pass
+female,group B,associate's degree,standard,none,82,80,77,STU408,79.67,79.67,B,Pass
+female,group D,high school,free/reduced,completed,52,57,56,STU409,55.0,55.0,D,Pass
+male,group D,associate's degree,standard,completed,87,84,85,STU410,85.33,85.33,A,Pass
+female,group D,master's degree,standard,completed,70,71,74,STU411,71.67,71.67,B,Pass
+male,group E,some college,standard,completed,84,83,78,STU412,81.67,81.67,A,Pass
+male,group D,associate's degree,standard,none,71,66,60,STU413,65.67,65.67,C,Pass
+male,group B,some high school,standard,completed,63,67,67,STU414,65.67,65.67,C,Pass
+female,group C,bachelor's degree,free/reduced,completed,51,72,79,STU415,67.33,67.33,C,Pass
+male,group E,high school,standard,none,84,73,69,STU416,75.33,75.33,B,Pass
+male,group C,bachelor's degree,standard,completed,71,74,68,STU417,71.0,71.0,B,Pass
+male,group C,associate's degree,standard,none,74,73,67,STU418,71.33,71.33,B,Pass
+male,group D,some college,standard,none,68,59,62,STU419,63.0,63.0,C,Pass
+male,group E,high school,free/reduced,completed,57,56,54,STU420,55.67,55.67,D,Pass
+female,group C,associate's degree,free/reduced,completed,82,93,93,STU421,89.33,89.33,A,Pass
+female,group D,high school,standard,completed,57,58,64,STU422,59.67,59.67,D,Pass
+female,group D,master's degree,free/reduced,completed,47,58,67,STU423,57.33,57.33,D,Pass
+female,group A,some high school,standard,completed,59,85,80,STU424,74.67,74.67,B,Pass
+male,group B,some college,free/reduced,none,41,39,34,STU425,38.0,38.0,F,Needs Improvement
+female,group C,some college,free/reduced,none,62,67,62,STU426,63.67,63.67,C,Pass
+male,group C,bachelor's degree,standard,none,86,83,86,STU427,85.0,85.0,A,Pass
+male,group C,some high school,free/reduced,none,69,71,65,STU428,68.33,68.33,C,Pass
+male,group A,some high school,free/reduced,none,65,59,53,STU429,59.0,59.0,D,Pass
+male,group C,some high school,free/reduced,none,68,63,54,STU430,61.67,61.67,C,Pass
+male,group C,associate's degree,free/reduced,none,64,66,59,STU431,63.0,63.0,C,Pass
+female,group C,high school,standard,none,61,72,70,STU432,67.67,67.67,C,Pass
+male,group C,high school,standard,none,61,56,55,STU433,57.33,57.33,D,Pass
+female,group A,some high school,free/reduced,none,47,59,50,STU434,52.0,52.0,D,Pass
+male,group C,some high school,standard,none,73,66,66,STU435,68.33,68.33,C,Pass
+male,group C,some college,free/reduced,completed,50,48,53,STU436,50.33,50.33,D,Pass
+male,group D,associate's degree,standard,none,75,68,64,STU437,69.0,69.0,C,Pass
+male,group D,associate's degree,free/reduced,none,75,66,73,STU438,71.33,71.33,B,Pass
+male,group C,high school,standard,none,70,56,51,STU439,59.0,59.0,D,Pass
+male,group D,some high school,standard,completed,89,88,82,STU440,86.33,86.33,A,Pass
+female,group C,some college,standard,completed,67,81,79,STU441,75.67,75.67,B,Pass
+female,group D,high school,standard,none,78,81,80,STU442,79.67,79.67,B,Pass
+female,group A,some high school,free/reduced,none,59,73,69,STU443,67.0,67.0,C,Pass
+female,group B,associate's degree,standard,none,73,83,76,STU444,77.33,77.33,B,Pass
+male,group A,some high school,free/reduced,none,79,82,73,STU445,78.0,78.0,B,Pass
+female,group C,some high school,standard,completed,67,74,77,STU446,72.67,72.67,B,Pass
+male,group D,some college,free/reduced,none,69,66,60,STU447,65.0,65.0,C,Pass
+male,group C,high school,standard,completed,86,81,80,STU448,82.33,82.33,A,Pass
+male,group B,high school,standard,none,47,46,42,STU449,45.0,45.0,F,Pass
+male,group B,associate's degree,standard,none,81,73,72,STU450,75.33,75.33,B,Pass
+female,group C,some college,free/reduced,completed,64,85,85,STU451,78.0,78.0,B,Pass
+female,group E,some college,standard,none,100,92,97,STU452,96.33,96.33,A+,Pass
+female,group C,associate's degree,free/reduced,none,65,77,74,STU453,72.0,72.0,B,Pass
+male,group C,some college,free/reduced,none,65,58,49,STU454,57.33,57.33,D,Pass
+female,group C,associate's degree,free/reduced,none,53,61,62,STU455,58.67,58.67,D,Pass
+male,group C,bachelor's degree,free/reduced,none,37,56,47,STU456,46.67,46.67,F,Needs Improvement
+female,group D,bachelor's degree,standard,none,79,89,89,STU457,85.67,85.67,A,Pass
+male,group D,associate's degree,free/reduced,none,53,54,48,STU458,51.67,51.67,D,Pass
+female,group E,bachelor's degree,standard,none,100,100,100,STU459,100.0,100.0,A+,Pass
+male,group B,high school,standard,completed,72,65,68,STU460,68.33,68.33,C,Pass
+male,group C,bachelor's degree,free/reduced,none,53,58,55,STU461,55.33,55.33,D,Pass
+male,group B,some college,free/reduced,none,54,54,45,STU462,51.0,51.0,D,Pass
+female,group E,some college,standard,none,71,70,76,STU463,72.33,72.33,B,Pass
+female,group C,some college,free/reduced,none,77,90,91,STU464,86.0,86.0,A,Pass
+male,group A,bachelor's degree,standard,completed,75,58,62,STU465,65.0,65.0,C,Pass
+female,group C,some college,standard,none,84,87,91,STU466,87.33,87.33,A,Pass
+female,group D,associate's degree,free/reduced,none,26,31,38,STU467,31.67,31.67,F,Needs Improvement
+male,group A,high school,free/reduced,completed,72,67,65,STU468,68.0,68.0,C,Pass
+female,group A,high school,free/reduced,completed,77,88,85,STU469,83.33,83.33,A,Pass
+male,group C,some college,standard,none,91,74,76,STU470,80.33,80.33,A,Pass
+female,group C,associate's degree,standard,completed,83,85,90,STU471,86.0,86.0,A,Pass
+female,group C,high school,standard,none,63,69,74,STU472,68.67,68.67,C,Pass
+female,group C,associate's degree,standard,completed,68,86,84,STU473,79.33,79.33,B,Pass
+female,group D,some high school,standard,none,59,67,61,STU474,62.33,62.33,C,Pass
+female,group B,associate's degree,standard,completed,90,90,91,STU475,90.33,90.33,A+,Pass
+female,group D,bachelor's degree,standard,completed,71,76,83,STU476,76.67,76.67,B,Pass
+male,group E,bachelor's degree,standard,completed,76,62,66,STU477,68.0,68.0,C,Pass
+male,group D,associate's degree,standard,none,80,68,72,STU478,73.33,73.33,B,Pass
+female,group D,master's degree,standard,none,55,64,70,STU479,63.0,63.0,C,Pass
+male,group E,associate's degree,standard,none,76,71,67,STU480,71.33,71.33,B,Pass
+male,group B,high school,standard,completed,73,71,68,STU481,70.67,70.67,B,Pass
+female,group D,associate's degree,free/reduced,none,52,59,56,STU482,55.67,55.67,D,Pass
+male,group C,some college,free/reduced,none,68,68,61,STU483,65.67,65.67,C,Pass
+male,group A,high school,standard,none,59,52,46,STU484,52.33,52.33,D,Pass
+female,group B,associate's degree,standard,none,49,52,54,STU485,51.67,51.67,D,Pass
+male,group C,high school,standard,none,70,74,71,STU486,71.67,71.67,B,Pass
+male,group D,some college,free/reduced,none,61,47,56,STU487,54.67,54.67,D,Pass
+female,group C,associate's degree,free/reduced,none,60,75,74,STU488,69.67,69.67,C,Pass
+male,group B,some high school,standard,completed,64,53,57,STU489,58.0,58.0,D,Pass
+male,group A,associate's degree,free/reduced,completed,79,82,82,STU490,81.0,81.0,A,Pass
+female,group A,associate's degree,free/reduced,none,65,85,76,STU491,75.33,75.33,B,Pass
+female,group C,associate's degree,standard,none,64,64,70,STU492,66.0,66.0,C,Pass
+female,group C,some college,standard,none,83,83,90,STU493,85.33,85.33,A,Pass
+female,group C,bachelor's degree,standard,none,81,88,90,STU494,86.33,86.33,A,Pass
+female,group B,high school,standard,none,54,64,68,STU495,62.0,62.0,C,Pass
+male,group D,high school,standard,completed,68,64,66,STU496,66.0,66.0,C,Pass
+female,group C,some college,standard,none,54,48,52,STU497,51.33,51.33,D,Pass
+female,group D,some college,free/reduced,completed,59,78,76,STU498,71.0,71.0,B,Pass
+female,group B,some high school,standard,none,66,69,68,STU499,67.67,67.67,C,Pass
+male,group E,some college,standard,none,76,71,72,STU500,73.0,73.0,B,Pass
+female,group D,master's degree,standard,none,74,79,82,STU501,78.33,78.33,B,Pass
+female,group B,associate's degree,standard,completed,94,87,92,STU502,91.0,91.0,A+,Pass
+male,group C,some college,free/reduced,none,63,61,54,STU503,59.33,59.33,D,Pass
+female,group E,associate's degree,standard,completed,95,89,92,STU504,92.0,92.0,A+,Pass
+female,group D,master's degree,free/reduced,none,40,59,54,STU505,51.0,51.0,D,Pass
+female,group B,some high school,standard,none,82,82,80,STU506,81.33,81.33,A,Pass
+male,group A,high school,standard,none,68,70,66,STU507,68.0,68.0,C,Pass
+male,group B,bachelor's degree,free/reduced,none,55,59,54,STU508,56.0,56.0,D,Pass
+male,group C,master's degree,standard,none,79,78,77,STU509,78.0,78.0,B,Pass
+female,group C,bachelor's degree,standard,none,86,92,87,STU510,88.33,88.33,A,Pass
+male,group D,some college,standard,none,76,71,73,STU511,73.33,73.33,B,Pass
+male,group A,some high school,standard,none,64,50,43,STU512,52.33,52.33,D,Pass
+male,group D,some high school,free/reduced,none,62,49,52,STU513,54.33,54.33,D,Pass
+female,group B,some high school,standard,completed,54,61,62,STU514,59.0,59.0,D,Pass
+female,group B,master's degree,free/reduced,completed,77,97,94,STU515,89.33,89.33,A,Pass
+female,group C,some high school,standard,completed,76,87,85,STU516,82.67,82.67,A,Pass
+female,group D,some college,standard,none,74,89,84,STU517,82.33,82.33,A,Pass
+female,group E,some college,standard,completed,66,74,73,STU518,71.0,71.0,B,Pass
+female,group D,some high school,standard,completed,66,78,78,STU519,74.0,74.0,B,Pass
+female,group B,high school,free/reduced,completed,67,78,79,STU520,74.67,74.67,B,Pass
+male,group D,some college,standard,none,71,49,52,STU521,57.33,57.33,D,Pass
+female,group C,associate's degree,standard,none,91,86,84,STU522,87.0,87.0,A,Pass
+male,group D,bachelor's degree,standard,none,69,58,57,STU523,61.33,61.33,C,Pass
+male,group C,master's degree,free/reduced,none,54,59,50,STU524,54.33,54.33,D,Pass
+male,group C,high school,standard,completed,53,52,49,STU525,51.33,51.33,D,Pass
+male,group E,some college,standard,none,68,60,59,STU526,62.33,62.33,C,Pass
+male,group C,some high school,free/reduced,completed,56,61,60,STU527,59.0,59.0,D,Pass
+female,group C,high school,free/reduced,none,36,53,43,STU528,44.0,44.0,F,Needs Improvement
+female,group D,bachelor's degree,free/reduced,none,29,41,47,STU529,39.0,39.0,F,Needs Improvement
+female,group C,associate's degree,standard,none,62,74,70,STU530,68.67,68.67,C,Pass
+female,group C,associate's degree,standard,completed,68,67,73,STU531,69.33,69.33,C,Pass
+female,group C,some high school,standard,none,47,54,53,STU532,51.33,51.33,D,Pass
+male,group E,associate's degree,standard,completed,62,61,58,STU533,60.33,60.33,C,Pass
+female,group E,associate's degree,standard,completed,79,88,94,STU534,87.0,87.0,A,Pass
+male,group B,high school,standard,completed,73,69,68,STU535,70.0,70.0,B,Pass
+female,group C,bachelor's degree,free/reduced,completed,66,83,83,STU536,77.33,77.33,B,Pass
+male,group C,associate's degree,standard,completed,51,60,58,STU537,56.33,56.33,D,Pass
+female,group D,high school,standard,none,51,66,62,STU538,59.67,59.67,D,Pass
+male,group E,bachelor's degree,standard,completed,85,66,71,STU539,74.0,74.0,B,Pass
+male,group A,associate's degree,standard,completed,97,92,86,STU540,91.67,91.67,A+,Pass
+male,group C,high school,standard,completed,75,69,68,STU541,70.67,70.67,B,Pass
+male,group D,associate's degree,free/reduced,completed,79,82,80,STU542,80.33,80.33,A,Pass
+female,group C,associate's degree,standard,none,81,77,79,STU543,79.0,79.0,B,Pass
+female,group D,associate's degree,standard,none,82,95,89,STU544,88.67,88.67,A,Pass
+female,group D,master's degree,standard,none,64,63,66,STU545,64.33,64.33,C,Pass
+male,group E,some high school,free/reduced,completed,78,83,80,STU546,80.33,80.33,A,Pass
+female,group A,some high school,standard,completed,92,100,97,STU547,96.33,96.33,A+,Pass
+male,group C,high school,standard,completed,72,67,64,STU548,67.67,67.67,C,Pass
+female,group C,high school,free/reduced,none,62,67,64,STU549,64.33,64.33,C,Pass
+male,group C,master's degree,standard,none,79,72,69,STU550,73.33,73.33,B,Pass
+male,group C,some high school,free/reduced,none,79,76,65,STU551,73.33,73.33,B,Pass
+male,group B,bachelor's degree,free/reduced,completed,87,90,88,STU552,88.33,88.33,A,Pass
+female,group B,associate's degree,standard,none,40,48,50,STU553,46.0,46.0,F,Pass
+male,group D,some college,free/reduced,none,77,62,64,STU554,67.67,67.67,C,Pass
+male,group E,associate's degree,standard,none,53,45,40,STU555,46.0,46.0,F,Pass
+female,group C,some college,free/reduced,none,32,39,33,STU556,34.67,34.67,F,Needs Improvement
+female,group C,associate's degree,standard,completed,55,72,79,STU557,68.67,68.67,C,Pass
+male,group C,master's degree,free/reduced,none,61,67,66,STU558,64.67,64.67,C,Pass
+female,group B,associate's degree,free/reduced,none,53,70,70,STU559,64.33,64.33,C,Pass
+male,group D,some high school,standard,none,73,66,62,STU560,67.0,67.0,C,Pass
+female,group D,some college,standard,completed,74,75,79,STU561,76.0,76.0,B,Pass
+female,group C,some college,standard,none,63,74,74,STU562,70.33,70.33,B,Pass
+male,group C,bachelor's degree,standard,completed,96,90,92,STU563,92.67,92.67,A+,Pass
+female,group D,some college,free/reduced,completed,63,80,80,STU564,74.33,74.33,B,Pass
+male,group B,bachelor's degree,free/reduced,none,48,51,46,STU565,48.33,48.33,F,Pass
+male,group B,associate's degree,standard,none,48,43,45,STU566,45.33,45.33,F,Pass
+female,group E,bachelor's degree,free/reduced,completed,92,100,100,STU567,97.33,97.33,A+,Pass
+female,group D,master's degree,free/reduced,completed,61,71,78,STU568,70.0,70.0,B,Pass
+male,group B,high school,free/reduced,none,63,48,47,STU569,52.67,52.67,D,Pass
+male,group D,bachelor's degree,free/reduced,none,68,68,67,STU570,67.67,67.67,C,Pass
+male,group B,some college,standard,completed,71,75,70,STU571,72.0,72.0,B,Pass
+male,group A,bachelor's degree,standard,none,91,96,92,STU572,93.0,93.0,A+,Pass
+female,group C,some college,standard,none,53,62,56,STU573,57.0,57.0,D,Pass
+female,group C,high school,free/reduced,completed,50,66,64,STU574,60.0,60.0,C,Pass
+female,group E,high school,standard,none,74,81,71,STU575,75.33,75.33,B,Pass
+male,group A,associate's degree,free/reduced,completed,40,55,53,STU576,49.33,49.33,F,Pass
+male,group A,some college,standard,completed,61,51,52,STU577,54.67,54.67,D,Pass
+female,group B,high school,standard,none,81,91,89,STU578,87.0,87.0,A,Pass
+female,group B,some college,free/reduced,completed,48,56,58,STU579,54.0,54.0,D,Pass
+female,group D,master's degree,standard,none,53,61,68,STU580,60.67,60.67,C,Pass
+female,group D,some high school,standard,none,81,97,96,STU581,91.33,91.33,A+,Pass
+female,group E,some high school,standard,none,77,79,80,STU582,78.67,78.67,B,Pass
+female,group D,bachelor's degree,free/reduced,none,63,73,78,STU583,71.33,71.33,B,Pass
+female,group D,associate's degree,standard,completed,73,75,80,STU584,76.0,76.0,B,Pass
+female,group D,some college,standard,none,69,77,77,STU585,74.33,74.33,B,Pass
+female,group C,associate's degree,standard,none,65,76,76,STU586,72.33,72.33,B,Pass
+female,group A,high school,standard,none,55,73,73,STU587,67.0,67.0,C,Pass
+female,group C,bachelor's degree,free/reduced,none,44,63,62,STU588,56.33,56.33,D,Pass
+female,group C,some college,standard,none,54,64,65,STU589,61.0,61.0,C,Pass
+female,group A,some high school,standard,none,48,66,65,STU590,59.67,59.67,D,Pass
+male,group C,some college,free/reduced,none,58,57,54,STU591,56.33,56.33,D,Pass
+male,group A,some high school,standard,none,71,62,50,STU592,61.0,61.0,C,Pass
+male,group E,bachelor's degree,standard,none,68,68,64,STU593,66.67,66.67,C,Pass
+female,group E,high school,standard,none,74,76,73,STU594,74.33,74.33,B,Pass
+female,group C,bachelor's degree,standard,completed,92,100,99,STU595,97.0,97.0,A+,Pass
+female,group C,bachelor's degree,standard,completed,56,79,72,STU596,69.0,69.0,C,Pass
+male,group B,high school,free/reduced,none,30,24,15,STU597,23.0,23.0,F,Needs Improvement
+male,group A,some high school,standard,none,53,54,48,STU598,51.67,51.67,D,Pass
+female,group D,high school,standard,none,69,77,73,STU599,73.0,73.0,B,Pass
+female,group D,some high school,standard,none,65,82,81,STU600,76.0,76.0,B,Pass
+female,group D,master's degree,standard,none,54,60,63,STU601,59.0,59.0,D,Pass
+female,group C,high school,standard,none,29,29,30,STU602,29.33,29.33,F,Needs Improvement
+female,group E,some college,standard,none,76,78,80,STU603,78.0,78.0,B,Pass
+male,group D,high school,free/reduced,none,60,57,51,STU604,56.0,56.0,D,Pass
+male,group D,master's degree,free/reduced,completed,84,89,90,STU605,87.67,87.67,A,Pass
+male,group C,some high school,standard,none,75,72,62,STU606,69.67,69.67,C,Pass
+female,group C,associate's degree,standard,none,85,84,82,STU607,83.67,83.67,A,Pass
+female,group C,master's degree,free/reduced,none,40,58,54,STU608,50.67,50.67,D,Pass
+female,group E,some college,standard,none,61,64,62,STU609,62.33,62.33,C,Pass
+female,group B,associate's degree,standard,none,58,63,65,STU610,62.0,62.0,C,Pass
+male,group D,some college,free/reduced,completed,69,60,63,STU611,64.0,64.0,C,Pass
+female,group C,some college,standard,none,58,59,66,STU612,61.0,61.0,C,Pass
+male,group C,bachelor's degree,standard,completed,94,90,91,STU613,91.67,91.67,A+,Pass
+female,group C,associate's degree,standard,none,65,77,74,STU614,72.0,72.0,B,Pass
+female,group A,associate's degree,standard,none,82,93,93,STU615,89.33,89.33,A,Pass
+female,group C,high school,standard,none,60,68,72,STU616,66.67,66.67,C,Pass
+female,group E,bachelor's degree,standard,none,37,45,38,STU617,40.0,40.0,F,Needs Improvement
+male,group D,bachelor's degree,standard,none,88,78,83,STU618,83.0,83.0,A,Pass
+male,group D,master's degree,standard,none,95,81,84,STU619,86.67,86.67,A,Pass
+male,group C,associate's degree,free/reduced,completed,65,73,68,STU620,68.67,68.67,C,Pass
+female,group C,high school,free/reduced,none,35,61,54,STU621,50.0,50.0,D,Needs Improvement
+male,group B,bachelor's degree,free/reduced,none,62,63,56,STU622,60.33,60.33,C,Pass
+male,group C,high school,free/reduced,completed,58,51,52,STU623,53.67,53.67,D,Pass
+male,group A,some college,standard,completed,100,96,86,STU624,94.0,94.0,A+,Pass
+female,group E,bachelor's degree,free/reduced,none,61,58,62,STU625,60.33,60.33,C,Pass
+male,group D,some college,standard,completed,100,97,99,STU626,98.67,98.67,A+,Pass
+male,group B,associate's degree,free/reduced,completed,69,70,63,STU627,67.33,67.33,C,Pass
+male,group D,associate's degree,standard,none,61,48,46,STU628,51.67,51.67,D,Pass
+male,group D,some college,free/reduced,none,49,57,46,STU629,50.67,50.67,D,Pass
+female,group C,some high school,standard,completed,44,51,55,STU630,50.0,50.0,D,Pass
+male,group D,some college,standard,none,67,64,70,STU631,67.0,67.0,C,Pass
+male,group B,high school,standard,none,79,60,65,STU632,68.0,68.0,C,Pass
+female,group B,bachelor's degree,standard,completed,66,74,81,STU633,73.67,73.67,B,Pass
+female,group C,high school,standard,none,75,88,85,STU634,82.67,82.67,A,Pass
+male,group D,some high school,standard,none,84,84,80,STU635,82.67,82.67,A,Pass
+male,group A,high school,standard,none,71,74,64,STU636,69.67,69.67,C,Pass
+female,group B,high school,free/reduced,completed,67,80,81,STU637,76.0,76.0,B,Pass
+female,group D,some high school,standard,completed,80,92,88,STU638,86.67,86.67,A,Pass
+male,group E,some college,standard,none,86,76,74,STU639,78.67,78.67,B,Pass
+female,group D,associate's degree,standard,none,76,74,73,STU640,74.33,74.33,B,Pass
+male,group D,high school,standard,none,41,52,51,STU641,48.0,48.0,F,Pass
+female,group D,associate's degree,free/reduced,completed,74,88,90,STU642,84.0,84.0,A,Pass
+female,group B,some high school,free/reduced,none,72,81,79,STU643,77.33,77.33,B,Pass
+female,group E,high school,standard,completed,74,79,80,STU644,77.67,77.67,B,Pass
+male,group B,high school,standard,none,70,65,60,STU645,65.0,65.0,C,Pass
+female,group B,bachelor's degree,standard,completed,65,81,81,STU646,75.67,75.67,B,Pass
+female,group D,associate's degree,standard,none,59,70,65,STU647,64.67,64.67,C,Pass
+female,group E,high school,free/reduced,none,64,62,68,STU648,64.67,64.67,C,Pass
+female,group B,high school,standard,none,50,53,55,STU649,52.67,52.67,D,Pass
+female,group D,some college,standard,completed,69,79,81,STU650,76.33,76.33,B,Pass
+male,group C,some high school,free/reduced,completed,51,56,53,STU651,53.33,53.33,D,Pass
+female,group A,high school,standard,completed,68,80,76,STU652,74.67,74.67,B,Pass
+female,group D,some college,standard,completed,85,86,98,STU653,89.67,89.67,A,Pass
+female,group A,associate's degree,standard,completed,65,70,74,STU654,69.67,69.67,C,Pass
+female,group B,some high school,standard,none,73,79,79,STU655,77.0,77.0,B,Pass
+female,group B,some college,standard,none,62,67,67,STU656,65.33,65.33,C,Pass
+male,group C,associate's degree,free/reduced,none,77,67,64,STU657,69.33,69.33,C,Pass
+male,group D,some high school,standard,none,69,66,61,STU658,65.33,65.33,C,Pass
+female,group D,associate's degree,free/reduced,none,43,60,58,STU659,53.67,53.67,D,Pass
+male,group D,associate's degree,standard,none,90,87,85,STU660,87.33,87.33,A,Pass
+male,group C,some college,free/reduced,none,74,77,73,STU661,74.67,74.67,B,Pass
+male,group C,some high school,standard,none,73,66,63,STU662,67.33,67.33,C,Pass
+female,group D,some college,free/reduced,none,55,71,69,STU663,65.0,65.0,C,Pass
+female,group C,high school,standard,none,65,69,67,STU664,67.0,67.0,C,Pass
+male,group D,associate's degree,standard,none,80,63,63,STU665,68.67,68.67,C,Pass
+female,group C,some high school,free/reduced,completed,50,60,60,STU666,56.67,56.67,D,Pass
+female,group C,some college,free/reduced,completed,63,73,71,STU667,69.0,69.0,C,Pass
+female,group B,bachelor's degree,free/reduced,none,77,85,87,STU668,83.0,83.0,A,Pass
+male,group C,some college,standard,none,73,74,61,STU669,69.33,69.33,C,Pass
+male,group D,associate's degree,standard,completed,81,72,77,STU670,76.67,76.67,B,Pass
+female,group C,high school,free/reduced,none,66,76,68,STU671,70.0,70.0,B,Pass
+male,group D,associate's degree,free/reduced,none,52,57,50,STU672,53.0,53.0,D,Pass
+female,group C,some college,standard,none,69,78,76,STU673,74.33,74.33,B,Pass
+female,group C,associate's degree,standard,completed,65,84,84,STU674,77.67,77.67,B,Pass
+female,group D,high school,standard,completed,69,77,78,STU675,74.67,74.67,B,Pass
+female,group B,some college,standard,completed,50,64,66,STU676,60.0,60.0,C,Pass
+female,group E,some college,standard,completed,73,78,76,STU677,75.67,75.67,B,Pass
+female,group C,some high school,standard,completed,70,82,76,STU678,76.0,76.0,B,Pass
+male,group D,associate's degree,free/reduced,none,81,75,78,STU679,78.0,78.0,B,Pass
+male,group D,some college,free/reduced,none,63,61,60,STU680,61.33,61.33,C,Pass
+female,group D,high school,standard,none,67,72,74,STU681,71.0,71.0,B,Pass
+male,group B,high school,standard,none,60,68,60,STU682,62.67,62.67,C,Pass
+male,group B,high school,standard,none,62,55,54,STU683,57.0,57.0,D,Pass
+female,group C,some high school,free/reduced,completed,29,40,44,STU684,37.67,37.67,F,Needs Improvement
+male,group B,some college,standard,completed,62,66,68,STU685,65.33,65.33,C,Pass
+female,group E,master's degree,standard,completed,94,99,100,STU686,97.67,97.67,A+,Pass
+male,group E,some college,standard,completed,85,75,68,STU687,76.0,76.0,B,Pass
+male,group D,associate's degree,free/reduced,none,77,78,73,STU688,76.0,76.0,B,Pass
+male,group A,high school,free/reduced,none,53,58,44,STU689,51.67,51.67,D,Pass
+male,group E,some college,free/reduced,none,93,90,83,STU690,88.67,88.67,A,Pass
+female,group C,associate's degree,standard,none,49,53,53,STU691,51.67,51.67,D,Pass
+female,group E,associate's degree,free/reduced,none,73,76,78,STU692,75.67,75.67,B,Pass
+female,group C,bachelor's degree,free/reduced,completed,66,74,81,STU693,73.67,73.67,B,Pass
+female,group D,associate's degree,standard,none,77,77,73,STU694,75.67,75.67,B,Pass
+female,group C,some high school,standard,none,49,63,56,STU695,56.0,56.0,D,Pass
+female,group D,some college,free/reduced,none,79,89,86,STU696,84.67,84.67,A,Pass
+female,group C,associate's degree,standard,completed,75,82,90,STU697,82.33,82.33,A,Pass
+female,group A,bachelor's degree,standard,none,59,72,70,STU698,67.0,67.0,C,Pass
+female,group D,associate's degree,standard,completed,57,78,79,STU699,71.33,71.33,B,Pass
+male,group C,high school,free/reduced,none,66,66,59,STU700,63.67,63.67,C,Pass
+female,group E,bachelor's degree,standard,completed,79,81,82,STU701,80.67,80.67,A,Pass
+female,group B,some high school,standard,none,57,67,72,STU702,65.33,65.33,C,Pass
+male,group A,bachelor's degree,standard,completed,87,84,87,STU703,86.0,86.0,A,Pass
+female,group D,some college,standard,none,63,64,67,STU704,64.67,64.67,C,Pass
+female,group B,some high school,free/reduced,completed,59,63,64,STU705,62.0,62.0,C,Pass
+male,group A,bachelor's degree,free/reduced,none,62,72,65,STU706,66.33,66.33,C,Pass
+male,group D,high school,standard,none,46,34,36,STU707,38.67,38.67,F,Needs Improvement
+male,group C,some college,standard,none,66,59,52,STU708,59.0,59.0,D,Pass
+male,group D,high school,standard,none,89,87,79,STU709,85.0,85.0,A,Pass
+female,group D,associate's degree,free/reduced,completed,42,61,58,STU710,53.67,53.67,D,Pass
+male,group C,some college,standard,completed,93,84,90,STU711,89.0,89.0,A,Pass
+female,group E,some high school,standard,completed,80,85,85,STU712,83.33,83.33,A,Pass
+female,group D,some college,standard,none,98,100,99,STU713,99.0,99.0,A+,Pass
+male,group D,master's degree,standard,none,81,81,84,STU714,82.0,82.0,A,Pass
+female,group B,some high school,standard,completed,60,70,74,STU715,68.0,68.0,C,Pass
+female,group B,associate's degree,free/reduced,completed,76,94,87,STU716,85.67,85.67,A,Pass
+male,group C,associate's degree,standard,completed,73,78,72,STU717,74.33,74.33,B,Pass
+female,group C,associate's degree,standard,completed,96,96,99,STU718,97.0,97.0,A+,Pass
+female,group C,high school,standard,none,76,76,74,STU719,75.33,75.33,B,Pass
+male,group E,associate's degree,free/reduced,completed,91,73,80,STU720,81.33,81.33,A,Pass
+female,group C,some college,free/reduced,none,62,72,70,STU721,68.0,68.0,C,Pass
+male,group D,some high school,free/reduced,completed,55,59,59,STU722,57.67,57.67,D,Pass
+female,group B,some high school,free/reduced,completed,74,90,88,STU723,84.0,84.0,A,Pass
+male,group C,high school,standard,none,50,48,42,STU724,46.67,46.67,F,Pass
+male,group B,some college,standard,none,47,43,41,STU725,43.67,43.67,F,Pass
+male,group E,some college,standard,completed,81,74,71,STU726,75.33,75.33,B,Pass
+female,group E,associate's degree,standard,completed,65,75,77,STU727,72.33,72.33,B,Pass
+male,group E,some high school,standard,completed,68,51,57,STU728,58.67,58.67,D,Pass
+female,group D,high school,free/reduced,none,73,92,84,STU729,83.0,83.0,A,Pass
+male,group C,some college,standard,none,53,39,37,STU730,43.0,43.0,F,Needs Improvement
+female,group B,associate's degree,free/reduced,completed,68,77,80,STU731,75.0,75.0,B,Pass
+male,group A,some high school,free/reduced,none,55,46,43,STU732,48.0,48.0,F,Pass
+female,group C,some college,standard,completed,87,89,94,STU733,90.0,90.0,A+,Pass
+male,group D,some high school,standard,none,55,47,44,STU734,48.67,48.67,F,Pass
+female,group E,some college,free/reduced,none,53,58,57,STU735,56.0,56.0,D,Pass
+male,group C,master's degree,standard,none,67,57,59,STU736,61.0,61.0,C,Pass
+male,group C,associate's degree,standard,none,92,79,84,STU737,85.0,85.0,A,Pass
+female,group B,some college,free/reduced,completed,53,66,73,STU738,64.0,64.0,C,Pass
+male,group D,associate's degree,standard,none,81,71,73,STU739,75.0,75.0,B,Pass
+male,group C,high school,free/reduced,none,61,60,55,STU740,58.67,58.67,D,Pass
+male,group D,bachelor's degree,standard,none,80,73,72,STU741,75.0,75.0,B,Pass
+female,group A,associate's degree,free/reduced,none,37,57,56,STU742,50.0,50.0,D,Needs Improvement
+female,group C,high school,standard,none,81,84,82,STU743,82.33,82.33,A,Pass
+female,group C,associate's degree,standard,completed,59,73,72,STU744,68.0,68.0,C,Pass
+male,group B,some college,free/reduced,none,55,55,47,STU745,52.33,52.33,D,Pass
+male,group D,associate's degree,standard,none,72,79,74,STU746,75.0,75.0,B,Pass
+male,group D,high school,standard,none,69,75,71,STU747,71.67,71.67,B,Pass
+male,group C,some college,standard,none,69,64,68,STU748,67.0,67.0,C,Pass
+female,group C,bachelor's degree,free/reduced,none,50,60,59,STU749,56.33,56.33,D,Pass
+male,group B,some college,standard,completed,87,84,86,STU750,85.67,85.67,A,Pass
+male,group D,some high school,standard,completed,71,69,68,STU751,69.33,69.33,C,Pass
+male,group E,some college,standard,none,68,72,65,STU752,68.33,68.33,C,Pass
+male,group C,master's degree,free/reduced,completed,79,77,75,STU753,77.0,77.0,B,Pass
+female,group C,some high school,standard,completed,77,90,85,STU754,84.0,84.0,A,Pass
+male,group C,associate's degree,free/reduced,none,58,55,53,STU755,55.33,55.33,D,Pass
+female,group E,associate's degree,standard,none,84,95,92,STU756,90.33,90.33,A+,Pass
+male,group D,some college,standard,none,55,58,52,STU757,55.0,55.0,D,Pass
+male,group E,bachelor's degree,free/reduced,completed,70,68,72,STU758,70.0,70.0,B,Pass
+female,group D,some college,free/reduced,completed,52,59,65,STU759,58.67,58.67,D,Pass
+male,group B,some college,standard,completed,69,77,77,STU760,74.33,74.33,B,Pass
+female,group C,high school,free/reduced,none,53,72,64,STU761,63.0,63.0,C,Pass
+female,group D,some high school,standard,none,48,58,54,STU762,53.33,53.33,D,Pass
+male,group D,some high school,standard,completed,78,81,86,STU763,81.67,81.67,A,Pass
+female,group B,high school,standard,none,62,62,63,STU764,62.33,62.33,C,Pass
+male,group D,some college,standard,none,60,63,59,STU765,60.67,60.67,C,Pass
+female,group B,high school,standard,none,74,72,72,STU766,72.67,72.67,B,Pass
+female,group C,high school,standard,completed,58,75,77,STU767,70.0,70.0,B,Pass
+male,group B,high school,standard,completed,76,62,60,STU768,66.0,66.0,C,Pass
+female,group D,some high school,standard,none,68,71,75,STU769,71.33,71.33,B,Pass
+male,group A,some college,free/reduced,none,58,60,57,STU770,58.33,58.33,D,Pass
+male,group B,high school,standard,none,52,48,49,STU771,49.67,49.67,F,Pass
+male,group D,bachelor's degree,standard,none,75,73,74,STU772,74.0,74.0,B,Pass
+female,group B,some high school,free/reduced,completed,52,67,72,STU773,63.67,63.67,C,Pass
+female,group C,bachelor's degree,free/reduced,none,62,78,79,STU774,73.0,73.0,B,Pass
+male,group B,some college,standard,none,66,65,60,STU775,63.67,63.67,C,Pass
+female,group B,some high school,free/reduced,none,49,58,55,STU776,54.0,54.0,D,Pass
+female,group B,high school,standard,none,66,72,70,STU777,69.33,69.33,C,Pass
+female,group C,some college,free/reduced,none,35,44,43,STU778,40.67,40.67,F,Needs Improvement
+female,group A,some college,standard,completed,72,79,82,STU779,77.67,77.67,B,Pass
+male,group E,associate's degree,standard,completed,94,85,82,STU780,87.0,87.0,A,Pass
+female,group D,associate's degree,free/reduced,none,46,56,57,STU781,53.0,53.0,D,Pass
+female,group B,master's degree,standard,none,77,90,84,STU782,83.67,83.67,A,Pass
+female,group B,high school,free/reduced,completed,76,85,82,STU783,81.0,81.0,A,Pass
+female,group C,associate's degree,standard,completed,52,59,62,STU784,57.67,57.67,D,Pass
+male,group C,bachelor's degree,standard,completed,91,81,79,STU785,83.67,83.67,A,Pass
+female,group B,some high school,standard,completed,32,51,44,STU786,42.33,42.33,F,Needs Improvement
+female,group E,some high school,free/reduced,none,72,79,77,STU787,76.0,76.0,B,Pass
+female,group B,some college,standard,none,19,38,32,STU788,29.67,29.67,F,Needs Improvement
+male,group C,associate's degree,free/reduced,none,68,65,61,STU789,64.67,64.67,C,Pass
+female,group C,master's degree,free/reduced,none,52,65,61,STU790,59.33,59.33,D,Pass
+female,group B,high school,standard,none,48,62,60,STU791,56.67,56.67,D,Pass
+female,group D,some college,free/reduced,none,60,66,70,STU792,65.33,65.33,C,Pass
+male,group D,high school,free/reduced,none,66,74,69,STU793,69.67,69.67,C,Pass
+male,group E,some high school,standard,completed,89,84,77,STU794,83.33,83.33,A,Pass
+female,group B,high school,standard,none,42,52,51,STU795,48.33,48.33,F,Pass
+female,group E,associate's degree,free/reduced,completed,57,68,73,STU796,66.0,66.0,C,Pass
+male,group D,high school,standard,none,70,70,70,STU797,70.0,70.0,B,Pass
+female,group E,associate's degree,free/reduced,none,70,84,81,STU798,78.33,78.33,B,Pass
+male,group E,some college,standard,none,69,60,54,STU799,61.0,61.0,C,Pass
+female,group C,associate's degree,standard,none,52,55,57,STU800,54.67,54.67,D,Pass
+male,group C,some high school,standard,completed,67,73,68,STU801,69.33,69.33,C,Pass
+male,group C,some high school,standard,completed,76,80,73,STU802,76.33,76.33,B,Pass
+female,group E,associate's degree,standard,none,87,94,95,STU803,92.0,92.0,A+,Pass
+female,group B,some college,standard,none,82,85,87,STU804,84.67,84.67,A,Pass
+female,group C,some college,standard,none,73,76,78,STU805,75.67,75.67,B,Pass
+male,group A,some college,free/reduced,none,75,81,74,STU806,76.67,76.67,B,Pass
+female,group D,some college,free/reduced,none,64,74,75,STU807,71.0,71.0,B,Pass
+female,group E,high school,free/reduced,none,41,45,40,STU808,42.0,42.0,F,Pass
+male,group C,high school,standard,none,90,75,69,STU809,78.0,78.0,B,Pass
+male,group B,bachelor's degree,standard,none,59,54,51,STU810,54.67,54.67,D,Pass
+male,group A,some high school,standard,none,51,31,36,STU811,39.33,39.33,F,Needs Improvement
+male,group A,high school,free/reduced,none,45,47,49,STU812,47.0,47.0,F,Pass
+female,group C,master's degree,standard,completed,54,64,67,STU813,61.67,61.67,C,Pass
+male,group E,some high school,standard,completed,87,84,76,STU814,82.33,82.33,A,Pass
+female,group C,high school,standard,none,72,80,83,STU815,78.33,78.33,B,Pass
+male,group B,some high school,standard,completed,94,86,87,STU816,89.0,89.0,A,Pass
+female,group A,bachelor's degree,standard,none,45,59,64,STU817,56.0,56.0,D,Pass
+male,group D,bachelor's degree,free/reduced,completed,61,70,76,STU818,69.0,69.0,C,Pass
+female,group B,high school,free/reduced,none,60,72,68,STU819,66.67,66.67,C,Pass
+female,group C,some high school,standard,none,77,91,88,STU820,85.33,85.33,A,Pass
+female,group A,some high school,standard,completed,85,90,92,STU821,89.0,89.0,A,Pass
+female,group D,bachelor's degree,free/reduced,none,78,90,93,STU822,87.0,87.0,A,Pass
+male,group E,some college,free/reduced,completed,49,52,51,STU823,50.67,50.67,D,Pass
+female,group B,high school,free/reduced,none,71,87,82,STU824,80.0,80.0,A,Pass
+female,group C,some high school,free/reduced,none,48,58,52,STU825,52.67,52.67,D,Pass
+male,group C,high school,standard,none,62,67,58,STU826,62.33,62.33,C,Pass
+female,group C,associate's degree,free/reduced,completed,56,68,70,STU827,64.67,64.67,C,Pass
+female,group C,some high school,standard,none,65,69,76,STU828,70.0,70.0,B,Pass
+female,group D,some high school,free/reduced,completed,69,86,81,STU829,78.67,78.67,B,Pass
+male,group B,some high school,standard,none,68,54,53,STU830,58.33,58.33,D,Pass
+female,group A,some college,free/reduced,none,61,60,57,STU831,59.33,59.33,D,Pass
+female,group C,bachelor's degree,free/reduced,completed,74,86,89,STU832,83.0,83.0,A,Pass
+male,group A,bachelor's degree,standard,none,64,60,58,STU833,60.67,60.67,C,Pass
+female,group B,high school,standard,completed,77,82,89,STU834,82.67,82.67,A,Pass
+male,group B,some college,standard,none,58,50,45,STU835,51.0,51.0,D,Pass
+female,group C,high school,standard,completed,60,64,74,STU836,66.0,66.0,C,Pass
+male,group E,high school,standard,none,73,64,57,STU837,64.67,64.67,C,Pass
+female,group A,high school,standard,completed,75,82,79,STU838,78.67,78.67,B,Pass
+male,group B,associate's degree,free/reduced,completed,58,57,53,STU839,56.0,56.0,D,Pass
+female,group C,associate's degree,standard,none,66,77,73,STU840,72.0,72.0,B,Pass
+female,group D,high school,free/reduced,none,39,52,46,STU841,45.67,45.67,F,Needs Improvement
+male,group C,some high school,standard,none,64,58,51,STU842,57.67,57.67,D,Pass
+female,group B,high school,free/reduced,completed,23,44,36,STU843,34.33,34.33,F,Needs Improvement
+male,group B,some college,free/reduced,completed,74,77,76,STU844,75.67,75.67,B,Pass
+female,group D,some high school,free/reduced,completed,40,65,64,STU845,56.33,56.33,D,Pass
+male,group E,master's degree,standard,none,90,85,84,STU846,86.33,86.33,A,Pass
+male,group C,master's degree,standard,completed,91,85,85,STU847,87.0,87.0,A,Pass
+male,group D,high school,standard,none,64,54,50,STU848,56.0,56.0,D,Pass
+female,group C,high school,standard,none,59,72,68,STU849,66.33,66.33,C,Pass
+male,group D,associate's degree,standard,none,80,75,69,STU850,74.67,74.67,B,Pass
+male,group C,master's degree,standard,none,71,67,67,STU851,68.33,68.33,C,Pass
+female,group A,high school,standard,none,61,68,63,STU852,64.0,64.0,C,Pass
+female,group E,some college,standard,none,87,85,93,STU853,88.33,88.33,A,Pass
+male,group E,some high school,standard,none,82,67,61,STU854,70.0,70.0,B,Pass
+male,group C,some high school,standard,none,62,64,55,STU855,60.33,60.33,C,Pass
+female,group B,bachelor's degree,standard,none,97,97,96,STU856,96.67,96.67,A+,Pass
+male,group B,some college,free/reduced,none,75,68,65,STU857,69.33,69.33,C,Pass
+female,group C,bachelor's degree,standard,none,65,79,81,STU858,75.0,75.0,B,Pass
+male,group B,high school,standard,completed,52,49,46,STU859,49.0,49.0,F,Pass
+male,group C,associate's degree,free/reduced,none,87,73,72,STU860,77.33,77.33,B,Pass
+female,group C,associate's degree,standard,none,53,62,53,STU861,56.0,56.0,D,Pass
+female,group E,master's degree,free/reduced,none,81,86,87,STU862,84.67,84.67,A,Pass
+male,group D,bachelor's degree,free/reduced,completed,39,42,38,STU863,39.67,39.67,F,Needs Improvement
+female,group C,some college,standard,completed,71,71,80,STU864,74.0,74.0,B,Pass
+male,group C,associate's degree,standard,none,97,93,91,STU865,93.67,93.67,A+,Pass
+male,group D,some college,standard,completed,82,82,88,STU866,84.0,84.0,A,Pass
+male,group C,high school,free/reduced,none,59,53,52,STU867,54.67,54.67,D,Pass
+male,group B,associate's degree,standard,none,61,42,41,STU868,48.0,48.0,F,Pass
+male,group E,associate's degree,free/reduced,completed,78,74,72,STU869,74.67,74.67,B,Pass
+male,group C,associate's degree,free/reduced,none,49,51,51,STU870,50.33,50.33,D,Pass
+male,group B,high school,standard,none,59,58,47,STU871,54.67,54.67,D,Pass
+female,group C,some college,standard,completed,70,72,76,STU872,72.67,72.67,B,Pass
+male,group B,associate's degree,standard,completed,82,84,78,STU873,81.33,81.33,A,Pass
+male,group E,associate's degree,free/reduced,none,90,90,82,STU874,87.33,87.33,A,Pass
+female,group C,bachelor's degree,free/reduced,none,43,62,61,STU875,55.33,55.33,D,Pass
+male,group C,some college,free/reduced,none,80,64,66,STU876,70.0,70.0,B,Pass
+male,group D,some college,standard,none,81,82,84,STU877,82.33,82.33,A,Pass
+male,group C,some high school,standard,none,57,61,54,STU878,57.33,57.33,D,Pass
+female,group D,some high school,standard,none,59,72,80,STU879,70.33,70.33,B,Pass
+female,group D,associate's degree,standard,none,64,76,74,STU880,71.33,71.33,B,Pass
+male,group C,bachelor's degree,standard,completed,63,64,66,STU881,64.33,64.33,C,Pass
+female,group E,bachelor's degree,standard,completed,71,70,70,STU882,70.33,70.33,B,Pass
+female,group B,high school,free/reduced,none,64,73,71,STU883,69.33,69.33,C,Pass
+male,group D,bachelor's degree,free/reduced,none,55,46,44,STU884,48.33,48.33,F,Pass
+female,group E,associate's degree,standard,none,51,51,54,STU885,52.0,52.0,D,Pass
+female,group C,associate's degree,standard,completed,62,76,80,STU886,72.67,72.67,B,Pass
+female,group E,associate's degree,standard,completed,93,100,95,STU887,96.0,96.0,A+,Pass
+male,group C,high school,free/reduced,none,54,72,59,STU888,61.67,61.67,C,Pass
+female,group D,some college,free/reduced,none,69,65,74,STU889,69.33,69.33,C,Pass
+male,group D,high school,free/reduced,none,44,51,48,STU890,47.67,47.67,F,Pass
+female,group E,some college,standard,completed,86,85,91,STU891,87.33,87.33,A,Pass
+female,group E,associate's degree,standard,none,85,92,85,STU892,87.33,87.33,A,Pass
+female,group A,master's degree,free/reduced,none,50,67,73,STU893,63.33,63.33,C,Pass
+male,group D,some high school,standard,completed,88,74,75,STU894,79.0,79.0,B,Pass
+female,group E,associate's degree,standard,none,59,62,69,STU895,63.33,63.33,C,Pass
+female,group E,some high school,free/reduced,none,32,34,38,STU896,34.67,34.67,F,Needs Improvement
+male,group B,high school,free/reduced,none,36,29,27,STU897,30.67,30.67,F,Needs Improvement
+female,group B,some high school,free/reduced,completed,63,78,79,STU898,73.33,73.33,B,Pass
+male,group D,associate's degree,standard,completed,67,54,63,STU899,61.33,61.33,C,Pass
+female,group D,some high school,standard,completed,65,78,82,STU900,75.0,75.0,B,Pass
+male,group D,master's degree,standard,none,85,84,89,STU901,86.0,86.0,A,Pass
+female,group C,master's degree,standard,none,73,78,74,STU902,75.0,75.0,B,Pass
+female,group A,high school,free/reduced,completed,34,48,41,STU903,41.0,41.0,F,Needs Improvement
+female,group D,bachelor's degree,free/reduced,completed,93,100,100,STU904,97.67,97.67,A+,Pass
+female,group D,some high school,free/reduced,none,67,84,84,STU905,78.33,78.33,B,Pass
+male,group D,some college,standard,none,88,77,77,STU906,80.67,80.67,A,Pass
+male,group B,high school,standard,none,57,48,51,STU907,52.0,52.0,D,Pass
+female,group D,some college,standard,completed,79,84,91,STU908,84.67,84.67,A,Pass
+female,group C,bachelor's degree,free/reduced,none,67,75,72,STU909,71.33,71.33,B,Pass
+male,group E,bachelor's degree,standard,completed,70,64,70,STU910,68.0,68.0,C,Pass
+male,group D,bachelor's degree,free/reduced,none,50,42,48,STU911,46.67,46.67,F,Pass
+female,group A,some college,standard,none,69,84,82,STU912,78.33,78.33,B,Pass
+female,group C,bachelor's degree,standard,completed,52,61,66,STU913,59.67,59.67,D,Pass
+female,group C,bachelor's degree,free/reduced,completed,47,62,66,STU914,58.33,58.33,D,Pass
+female,group B,associate's degree,free/reduced,none,46,61,55,STU915,54.0,54.0,D,Pass
+female,group E,some college,standard,none,68,70,66,STU916,68.0,68.0,C,Pass
+male,group E,bachelor's degree,standard,completed,100,100,100,STU917,100.0,100.0,A+,Pass
+female,group C,high school,standard,none,44,61,52,STU918,52.33,52.33,D,Pass
+female,group C,associate's degree,standard,completed,57,77,80,STU919,71.33,71.33,B,Pass
+male,group B,some college,standard,completed,91,96,91,STU920,92.67,92.67,A+,Pass
+male,group D,high school,free/reduced,none,69,70,67,STU921,68.67,68.67,C,Pass
+female,group C,high school,free/reduced,none,35,53,46,STU922,44.67,44.67,F,Needs Improvement
+male,group D,high school,standard,none,72,66,66,STU923,68.0,68.0,C,Pass
+female,group B,associate's degree,free/reduced,none,54,65,65,STU924,61.33,61.33,C,Pass
+male,group D,high school,free/reduced,none,74,70,69,STU925,71.0,71.0,B,Pass
+male,group E,some high school,standard,completed,74,64,60,STU926,66.0,66.0,C,Pass
+male,group E,associate's degree,free/reduced,none,64,56,52,STU927,57.33,57.33,D,Pass
+female,group D,high school,free/reduced,completed,65,61,71,STU928,65.67,65.67,C,Pass
+male,group E,associate's degree,free/reduced,completed,46,43,44,STU929,44.33,44.33,F,Pass
+female,group C,some high school,free/reduced,none,48,56,51,STU930,51.67,51.67,D,Pass
+male,group C,some college,free/reduced,completed,67,74,70,STU931,70.33,70.33,B,Pass
+male,group D,some college,free/reduced,none,62,57,62,STU932,60.33,60.33,C,Pass
+male,group D,associate's degree,free/reduced,completed,61,71,73,STU933,68.33,68.33,C,Pass
+male,group C,bachelor's degree,free/reduced,completed,70,75,74,STU934,73.0,73.0,B,Pass
+male,group C,associate's degree,standard,completed,98,87,90,STU935,91.67,91.67,A+,Pass
+male,group D,some college,free/reduced,none,70,63,58,STU936,63.67,63.67,C,Pass
+male,group A,associate's degree,standard,none,67,57,53,STU937,59.0,59.0,D,Pass
+female,group E,high school,free/reduced,none,57,58,57,STU938,57.33,57.33,D,Pass
+male,group D,some college,standard,completed,85,81,85,STU939,83.67,83.67,A,Pass
+male,group D,some high school,standard,completed,77,68,69,STU940,71.33,71.33,B,Pass
+male,group C,master's degree,free/reduced,completed,72,66,72,STU941,70.0,70.0,B,Pass
+female,group D,master's degree,standard,none,78,91,96,STU942,88.33,88.33,A,Pass
+male,group C,high school,standard,none,81,66,64,STU943,70.33,70.33,B,Pass
+male,group A,some high school,free/reduced,completed,61,62,61,STU944,61.33,61.33,C,Pass
+female,group B,high school,standard,none,58,68,61,STU945,62.33,62.33,C,Pass
+female,group C,associate's degree,standard,none,54,61,58,STU946,57.67,57.67,D,Pass
+male,group B,high school,standard,none,82,82,80,STU947,81.33,81.33,A,Pass
+female,group D,some college,free/reduced,none,49,58,60,STU948,55.67,55.67,D,Pass
+male,group B,some high school,free/reduced,completed,49,50,52,STU949,50.33,50.33,D,Pass
+female,group E,high school,free/reduced,completed,57,75,73,STU950,68.33,68.33,C,Pass
+male,group E,high school,standard,none,94,73,71,STU951,79.33,79.33,B,Pass
+female,group D,some college,standard,completed,75,77,83,STU952,78.33,78.33,B,Pass
+female,group E,some high school,free/reduced,none,74,74,72,STU953,73.33,73.33,B,Pass
+male,group C,high school,standard,completed,58,52,54,STU954,54.67,54.67,D,Pass
+female,group C,some college,standard,none,62,69,69,STU955,66.67,66.67,C,Pass
+male,group E,associate's degree,standard,none,72,57,62,STU956,63.67,63.67,C,Pass
+male,group C,some college,standard,none,84,87,81,STU957,84.0,84.0,A,Pass
+female,group D,master's degree,standard,none,92,100,100,STU958,97.33,97.33,A+,Pass
+female,group D,high school,standard,none,45,63,59,STU959,55.67,55.67,D,Pass
+male,group C,high school,standard,none,75,81,71,STU960,75.67,75.67,B,Pass
+female,group A,some college,standard,none,56,58,64,STU961,59.33,59.33,D,Pass
+female,group D,some high school,free/reduced,none,48,54,53,STU962,51.67,51.67,D,Pass
+female,group E,associate's degree,standard,none,100,100,100,STU963,100.0,100.0,A+,Pass
+female,group C,some high school,free/reduced,completed,65,76,75,STU964,72.0,72.0,B,Pass
+male,group D,some college,standard,none,72,57,58,STU965,62.33,62.33,C,Pass
+female,group D,some college,standard,none,62,70,72,STU966,68.0,68.0,C,Pass
+male,group A,some high school,standard,completed,66,68,64,STU967,66.0,66.0,C,Pass
+male,group C,some college,standard,none,63,63,60,STU968,62.0,62.0,C,Pass
+female,group E,associate's degree,standard,none,68,76,67,STU969,70.33,70.33,B,Pass
+female,group B,bachelor's degree,standard,none,75,84,80,STU970,79.67,79.67,B,Pass
+female,group D,bachelor's degree,standard,none,89,100,100,STU971,96.33,96.33,A+,Pass
+male,group C,some high school,standard,completed,78,72,69,STU972,73.0,73.0,B,Pass
+female,group A,high school,free/reduced,completed,53,50,60,STU973,54.33,54.33,D,Pass
+female,group D,some college,free/reduced,none,49,65,61,STU974,58.33,58.33,D,Pass
+female,group A,some college,standard,none,54,63,67,STU975,61.33,61.33,C,Pass
+female,group C,some college,standard,completed,64,82,77,STU976,74.33,74.33,B,Pass
+male,group B,some college,free/reduced,completed,60,62,60,STU977,60.67,60.67,C,Pass
+male,group C,associate's degree,standard,none,62,65,58,STU978,61.67,61.67,C,Pass
+male,group D,high school,standard,completed,55,41,48,STU979,48.0,48.0,F,Pass
+female,group C,associate's degree,standard,none,91,95,94,STU980,93.33,93.33,A+,Pass
+female,group B,high school,free/reduced,none,8,24,23,STU981,18.33,18.33,F,Needs Improvement
+male,group D,some high school,standard,none,81,78,78,STU982,79.0,79.0,B,Pass
+male,group B,some high school,standard,completed,79,85,86,STU983,83.33,83.33,A,Pass
+female,group A,some college,standard,completed,78,87,91,STU984,85.33,85.33,A,Pass
+female,group C,some high school,standard,none,74,75,82,STU985,77.0,77.0,B,Pass
+male,group A,high school,standard,none,57,51,54,STU986,54.0,54.0,D,Pass
+female,group C,associate's degree,standard,none,40,59,51,STU987,50.0,50.0,D,Pass
+male,group E,some high school,standard,completed,81,75,76,STU988,77.33,77.33,B,Pass
+female,group A,some high school,free/reduced,none,44,45,45,STU989,44.67,44.67,F,Pass
+female,group D,some college,free/reduced,completed,67,86,83,STU990,78.67,78.67,B,Pass
+male,group E,high school,free/reduced,completed,86,81,75,STU991,80.67,80.67,A,Pass
+female,group B,some high school,standard,completed,65,82,78,STU992,75.0,75.0,B,Pass
+female,group D,associate's degree,free/reduced,none,55,76,76,STU993,69.0,69.0,C,Pass
+female,group D,bachelor's degree,free/reduced,none,62,72,74,STU994,69.33,69.33,C,Pass
+male,group A,high school,standard,none,63,63,62,STU995,62.67,62.67,C,Pass
+female,group E,master's degree,standard,completed,88,99,95,STU996,94.0,94.0,A+,Pass
+male,group C,high school,free/reduced,none,62,55,55,STU997,57.33,57.33,D,Pass
+female,group C,high school,free/reduced,completed,59,71,65,STU998,65.0,65.0,C,Pass
+female,group D,some college,standard,completed,68,78,77,STU999,74.33,74.33,B,Pass
+female,group D,some college,free/reduced,none,77,86,86,STU1000,83.0,83.0,A,Pass
